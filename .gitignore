@@ -1,0 +1,7 @@
+/build/
+/bin/
+/target/
+/woproject/
+/.settings/
+.classpath
+Resources/Info.plist
